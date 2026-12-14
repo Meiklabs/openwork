@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@openwork/evidence-provider": "workspace:*",
-    "freestyle": "0.2.13",
+    "freestyle": "0.2.24",
     "@openwork/sandbox": "workspace:*",
     "@openwork/sandbox-freestyle": "workspace:*"
   },
